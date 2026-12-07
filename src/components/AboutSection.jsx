@@ -105,6 +105,14 @@ const AboutSection = () => {
   role: "Resource Planning",
   image: "/about/anamika.avif",
 },
+
+
+{
+  name: "Khusi Prasad",
+  role: "Resource Planning",
+  image: "/about/khusi.avif",
+},
+
 {
   name: "Antika Roy",
   role: "Resource Planning",
