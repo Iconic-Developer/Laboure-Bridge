@@ -170,6 +170,11 @@ const ClientsSection = () => {
   
     {
       name: "ADANI Group",
+      logo: "https://cameoconstructions.com/images/logo.svg",
+    },
+
+      {
+      name: "Cameo",
       logo: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Adani_logo_2012.svg",
     },
     
