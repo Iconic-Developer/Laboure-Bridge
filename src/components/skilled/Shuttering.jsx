@@ -11,16 +11,8 @@ const Shuttering = () => {
     const navigate = useNavigate();
 
    const clickhandler = () => {
-        navigate("/");
-        const totalHeight =
-      document.documentElement.scrollHeight - window.innerHeight;
+        navigate("/services");
 
-    const scrollTo = totalHeight * 1 ; // Scroll to the middle of the page
-
-    window.scrollTo({
-      top: scrollTo,
-      behavior: "smooth",
-    });
     };
 
 

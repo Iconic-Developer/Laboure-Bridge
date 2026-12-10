@@ -26,6 +26,8 @@ import {
   CreditCard,
 } from "lucide-react";
 import { ul } from "framer-motion/client";
+import Footer from "./Footer";
+import Navbar from "./NavbarCSS";
 
 const ServicesSection = () => {
 
@@ -225,7 +227,8 @@ const ServicesSection = () => {
     }
   };
 
-  return (
+  return <>
+  <Navbar />
     <section
       id="services"
       className="py-20 bg-gradient-to-br from-gray-50 to-gray-100"
@@ -308,8 +311,8 @@ const ServicesSection = () => {
 
      
     </section>
-    
-  );
+    <Footer />
+  </>
 
 };
 
