@@ -249,7 +249,7 @@ const ClientsSection = () => {
       name: "NCC Limited",
       logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaI2zGNYT_b8vfTGuQJZ3uVG7MsOpIMwG9mg&s",
     },
-    
+
     {
       name: "Casagrand",
       logo: "https://buzzfame.in/wp-content/uploads/2023/04/Casagrand-Logo.webp",

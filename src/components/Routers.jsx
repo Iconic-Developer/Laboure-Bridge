@@ -37,6 +37,9 @@ import Payroll from "./nmr/Payroll.jsx";
 import Compliances from "./nmr/Compliance.jsx";
 import Careers from "./Careers.jsx";
 import LMS from "./LMS.jsx";
+import ServicesSection from './ServicesSection.jsx';
+import StaffingDivision from "../pages/StaffingDivision.jsx";
+
 
 const Routers = () => {
   return <>
@@ -45,6 +48,7 @@ const Routers = () => {
       <Routes>
         <Route path="/" element={<App />} />
         <Route path="/about" element={<AboutPage />} />
+        <Route path="/services" element={<ServicesSection />} />
         <Route path="/projects" element={<ProjectsPage />} />
         <Route path="/milestones" element={<MilestonesPage />} />
         <Route path="/contact" element={<ContactPage />} />
@@ -80,6 +84,7 @@ const Routers = () => {
           <Route path="/compliances" element={<Compliances />} />
           <Route path="/careers" element={<Careers />} />
           <Route path="/lms" element={<LMS />} />
+          <Route path="/staffing" element={<StaffingDivision />} />
       </Routes>
     </Router>
   </>

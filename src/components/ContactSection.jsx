@@ -36,6 +36,7 @@ const ContactSection = () => {
     "Project-Based Staffing",
     "Turnkey Workforce Solutions",
     "NMR and Contract Labour",
+    "Staffing ( IT & Non-IT )",
     "Other",
   ];
 

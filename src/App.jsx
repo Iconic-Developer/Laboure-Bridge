@@ -22,9 +22,9 @@ function App() {
       </div>
 
       {/* Services Section */}
-      <div id="services">
+      {/* <div id="services">
         <ServicesSection />
-      </div>
+      </div> */}
 
       {/* Clients & Why Choose Us Section */}
       <div id="clients">
