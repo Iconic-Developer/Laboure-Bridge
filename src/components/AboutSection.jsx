@@ -46,28 +46,35 @@ const AboutSection = () => {
       role: "Asst Manager-Resource & Mobilisation",
       image: "/about/debajyoti.avif",
     },
-
-{
-  name: "Puja Sarkar",
-  role: "Asst Manager-Resource & Mobilisation",
-  image: "/about/puja.avif",
-},
-{
-  name: "Dadan Chowdhary",
-  role: "Asst Manager-Resource & Mobilisation",
-  image: "/about/dadan.avif",
-},
-
+      {
+      name: "Aniket Sharma",
+      role: "Asst Manager-Resource & Mobilisation",
+      image: "/about/Aniket.avif",
+    },
 {
   name: "Anitesh Chakraborty",
   role: "Software Developer",
   image: "/about/Ani.avif",
 },
 {
-  name: "Ramen Sadhukhan",
-  role: "Software Developer",
-  image: "/about/ramen.avif",
+  name: "Puja Sarkar",
+  role: "Asst Manager-Resource & Mobilisation",
+  image: "/about/puja.avif",
 },
+{
+  name: "MD Sahin",
+  role: "Asst Manager-Resource & Mobilisation",
+  image: "/about/shamim.avif",
+},
+
+{
+  name: "Dadan Chowdhary",
+  role: "Asst Manager-Resource & Mobilisation",
+  image: "/about/dadan.avif",
+},
+
+
+
 
 {
   name: "Banani Karmakar",
@@ -90,11 +97,7 @@ const AboutSection = () => {
   image: "/about/sulagna.avif",
 },
 
-{
-  name: "Saraswati Goswami",
-  role: "Resource Planning",
-  image: "/about/saraswati.avif",
-},
+
 {
   name: "Ashka Shaw",
   role: "Resource Planning",
@@ -105,8 +108,21 @@ const AboutSection = () => {
   role: "Resource Planning",
   image: "/about/anamika.avif",
 },
-
-
+{
+  name: "Ritu Manna",
+  role: "Resource Planning",
+  image: "/about/Ritu.avif",
+},
+{
+  name: "Ramen Sadhukhan",
+  role: "Software Developer",
+  image: "/about/ramen.avif",
+},
+{
+  name: "Saraswati Goswami",
+  role: "Resource Planning",
+  image: "/about/saraswati.avif",
+},
 {
   name: "Khusi Prasad",
   role: "Resource Planning",
