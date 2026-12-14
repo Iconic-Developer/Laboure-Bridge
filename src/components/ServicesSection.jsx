@@ -243,7 +243,7 @@ const ServicesSection = () => {
             </span>
           </h2>
           <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-4xl mx-auto">
-            LABOUR BRIDGES India offers a comprehensive range of manpower
+            LABOUR BRIDGES INDIA offers a comprehensive range of manpower
             services tailored to the infrastructure, engineering, construction,
             and manufacturing sectors.
           </p>

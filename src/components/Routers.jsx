@@ -39,6 +39,7 @@ import Careers from "./Careers.jsx";
 import LMS from "./LMS.jsx";
 import ServicesSection from './ServicesSection.jsx';
 import StaffingDivision from "../pages/StaffingDivision.jsx";
+import SkillDevelopment from "../pages/SkillDevelopment.jsx";
 
 
 const Routers = () => {
@@ -85,6 +86,7 @@ const Routers = () => {
           <Route path="/careers" element={<Careers />} />
           <Route path="/lms" element={<LMS />} />
           <Route path="/staffing" element={<StaffingDivision />} />
+          <Route path="/skill-development" element={<SkillDevelopment />} />
       </Routes>
     </Router>
   </>
