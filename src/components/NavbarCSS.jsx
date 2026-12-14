@@ -6,6 +6,7 @@ import {
   ChevronDown,
   Building2,
   Users,
+  GraduationCap,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -30,6 +31,7 @@ const Navbar = () => {
     { name: "LMS", href: "/lms", type: "route" },
   ];
 
+  // All services in one dropdown
   const services = [
     {
       name: "Construction",
@@ -42,6 +44,12 @@ const Navbar = () => {
       description: "Professional workforce solutions",
       href: "/staffing",
       icon: Users,
+    },
+    {
+      name: "Skill Development",
+      description: "Training and workforce development solutions",
+      href: "/skill-development",
+      icon: GraduationCap,
     },
   ];
 
@@ -84,7 +92,6 @@ const Navbar = () => {
 
       {/* Main Navbar */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
         <div className="flex justify-between items-center h-16">
 
           {/* Logo */}
@@ -107,9 +114,7 @@ const Navbar = () => {
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center space-x-1">
-
             {navLinks.map((link, index) => (
-
               <div key={link.name}>
 
                 {link.type === "route" && (
@@ -161,10 +166,8 @@ const Navbar = () => {
                     />
                   </button>
                 )}
-
               </div>
             ))}
-
           </div>
 
           {/* Mobile Menu Button */}
@@ -183,21 +186,19 @@ const Navbar = () => {
               )}
             </button>
           </div>
-
         </div>
       </div>
 
-      {/* SEPARATE DESKTOP SERVICES DROPDOWN */}
+      {/* DESKTOP SERVICES DROPDOWN */}
       {desktopServicesOpen && (
         <div
           ref={dropdownRef}
           onMouseLeave={() => setDesktopServicesOpen(false)}
-          className="hidden lg:block fixed top-16 w-72 bg-white rounded-xl shadow-2xl border border-gray-200 z-[9999] overflow-hidden"
+          className="hidden lg:block fixed top-16 w-80 bg-white rounded-xl shadow-2xl border border-gray-200 z-[9999] overflow-hidden"
           style={{
             left: `${dropdownPosition}px`,
           }}
         >
-
           {services.map((service) => {
             const Icon = service.icon;
 
@@ -224,7 +225,6 @@ const Navbar = () => {
               </Link>
             );
           })}
-
         </div>
       )}
 
@@ -239,12 +239,10 @@ const Navbar = () => {
 
           {/* Sidebar */}
           <div className="fixed top-0 right-0 h-full w-72 sm:w-80 bg-white shadow-2xl z-50 lg:hidden">
-
             <div className="flex flex-col h-full">
 
               {/* Sidebar Header */}
               <div className="flex items-center justify-between p-3 border-b border-gray-200 min-h-[60px]">
-
                 <Link
                   to="/"
                   onClick={closeMobileMenu}
@@ -274,16 +272,12 @@ const Navbar = () => {
                 >
                   <X size={20} />
                 </button>
-
               </div>
 
               {/* Mobile Navigation */}
               <div className="flex-1 px-4 py-6 overflow-y-auto">
-
                 <nav className="space-y-2">
-
                   {navLinks.map((link) => (
-
                     <div key={link.name}>
 
                       {link.type === "route" && (
@@ -328,7 +322,6 @@ const Navbar = () => {
 
                           {mobileServicesOpen && (
                             <div className="ml-4 mt-2 pl-3 border-l-2 border-yellow-400">
-
                               {services.map((service) => {
                                 const Icon = service.icon;
 
@@ -344,22 +337,18 @@ const Navbar = () => {
                                   </Link>
                                 );
                               })}
-
                             </div>
                           )}
                         </>
                       )}
-
                     </div>
                   ))}
-
                 </nav>
               </div>
             </div>
           </div>
         </>
       )}
-
     </nav>
   );
 };
