@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import "./SkillDevelopment.css";
+import SkillDevelopmentClient from "./SkillDevelopmentClient.jsx";
 import Navbar from "../components/NavbarCSS";
 import Footer from "../components/Footer";
 
@@ -774,6 +775,10 @@ export default function LabourBridgesPage() {
 
     </div>
   </div>
+</section>
+
+<section>
+  <SkillDevelopmentClient />
 </section>
 
 
