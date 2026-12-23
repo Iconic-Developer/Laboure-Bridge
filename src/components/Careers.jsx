@@ -7,6 +7,56 @@ import { div } from "framer-motion/client";
 import Celebration from "../components/Celebration";
 
 const jobs = [
+    {
+    img: "/career/recruiting/billing_executive.jpeg",
+    title: "Billing Executive",
+    icon: "🧾",
+    description:
+      "Manage billing operations, prepare invoices, maintain financial records and ensure accurate documentation of project expenses, payments and transactions.",
+    tags: ["Full Time", "Billing", "Accounts"],
+    femaleOnly: false,
+    maleOnly: true,
+  },
+  {
+    img: "/career/recruiting/civil_foreman.jpeg",
+    title: "Civil Foreman",
+    icon: "👷",
+    description:
+      "Supervise daily construction activities, coordinate workers, monitor site progress and ensure all civil work is completed according to project plans and safety standards.",
+    tags: ["Full Time", "Site Supervision", "Construction"],
+    femaleOnly: false,
+    maleOnly: true,
+  },
+  {
+    img: "/career/recruiting/mivan_supervisor.jpeg",
+    title: "Mivan Supervisor",
+    icon: "🏗️",
+    description:
+      "Oversee Mivan formwork operations, coordinate site workers, monitor shuttering and concreting activities and ensure quality, accuracy and timely completion of work.",
+    tags: ["Full Time", "Mivan Formwork", "Site Supervision"],
+    femaleOnly: false,
+    maleOnly: true,
+  },
+  {
+    img: "/career/recruiting/project_manager.jpeg",
+    title: "Project Manager",
+    icon: "📋",
+    description:
+      "Plan, manage and execute construction projects by coordinating teams, monitoring budgets, tracking project timelines and ensuring quality and successful project delivery.",
+    tags: ["Full Time", "Project Management", "Leadership"],
+    femaleOnly: false,
+    maleOnly: true,
+  },
+  {
+    img: "/career/recruiting/store_supervisor.jpeg",
+    title: "Store Supervisor",
+    icon: "📦",
+    description:
+      "Manage construction material inventory, supervise store operations, maintain stock records, monitor material receipts and dispatches and ensure proper storage and availability of materials.",
+    tags: ["Full Time", "Inventory", "Store Management"],
+    femaleOnly: false,
+    maleOnly: true,
+  },
   {
     img: "/career/lro.jpeg",
     title: "LRO",
