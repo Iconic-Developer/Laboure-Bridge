@@ -28,7 +28,7 @@ const Navbar = () => {
     { name: "Milestones", href: "/milestones", type: "route" },
     { name: "Careers", href: "/careers", type: "route" },
     { name: "Contact Us", href: "/contact", type: "route" },
-    { name: "LMS", href: "/lms", type: "route" },
+    { name: "Learning Academy", href: "/lms", type: "route" },
   ];
 
   // All services in one dropdown
