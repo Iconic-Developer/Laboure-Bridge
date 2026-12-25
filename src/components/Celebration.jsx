@@ -135,7 +135,56 @@ const celebrations = [
   title: "Birthday Joy",
   description: "Sharing smiles, laughter, and warm wishes as we make every birthday a special celebration.",
 },
+  {
+    id: 18,
+    type: "image",
+    image: "/celebration/sulagna_ritu.avif",
+    category: "Festivals",
+    title: "Moment of Celebration",
+    description: "Wishing everyone a festive season filled with peace, prosperity, and happiness.",
+  },
+  {
+    id: 19,
+    type: "image",
+    image: "/celebration/banani_ashka.avif",
+    category: "Festivals",
+    title: "A Season of Togetherness",
+    description: "Celebrating unity, friendship, and the bonds that make us stronger.",
+  },
+  {
+    id: 20,
+    type: "image",
+    image: "/celebration/sulagna_disha.avif",
+    category: "Festivals",
+    title: "Season of Giving",
+    description: "Spreading kindness, sharing joy, and making every moment meaningful.",
+  },
+  {
+    id: 21,
+    type: "image",
+    image: "/celebration/disha_anamika.avif",
+    category: "Festivals",
+    title: "Moments of Joy",
+    description: "Celebrating the little moments that create wonderful memories together.",
+  },
 
+    {
+    id:22,
+    type: "image",
+    image: "/celebration/female_group.avif",
+    category: "Festivals",
+    title: "Together We Celebrate",
+    description: "A symbol of hope, happiness, and togetherness shining bright this festive season.",
+  },
+
+  {
+    id: 23,
+    type: "image",
+    image: "/celebration/tree.avif",
+    category: "Festivals",
+    title: "Marry Christmas 2026",
+    description: "Bringing people together through the joy, warmth, and spirit of Christmas.",
+  },
 
 ];
 
@@ -151,11 +200,12 @@ export default function Celebrations() {
   const [activeCategory, setActiveCategory] = useState("All");
 
   const filteredPhotos =
-    activeCategory === "All"
-      ? celebrations
-      : celebrations.filter(
-          (item) => item.category === activeCategory
-        );
+  (activeCategory === "All"
+    ? celebrations
+    : celebrations.filter(
+        (item) => item.category === activeCategory
+      )
+  ).sort((a, b) => b.id - a.id);
 
   return (
     <section className="celebrations-section" id="celebrations">
