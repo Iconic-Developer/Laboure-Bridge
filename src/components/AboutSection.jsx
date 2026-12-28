@@ -111,7 +111,12 @@ const AboutSection = () => {
 {
   name: "Ritu Manna",
   role: "Resource Planning",
-  image: "/about/Ritu.avif",
+  image: "/about/ritu.avif",
+},
+{
+  name: "Isha Das",
+  role: "Resource Planning",
+  image: "/about/isha.avif",
 },
 {
   name: "Ramen Sadhukhan",
